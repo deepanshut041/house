@@ -1,0 +1,12 @@
+# Track the editable Blender design only.
+/*
+!/.gitignore
+!/floorplan/
+/floorplan/**
+!/floorplan/**/
+!/floorplan/**/*.blend
+
+# Local records, recovery copies and the Pages walkthrough.
+/private/
+/archive/
+/floorplan/walkthrough/house-walkthrough.html
